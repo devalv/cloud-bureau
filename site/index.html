@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#a5d5ff">
+  <title>Бюро облаков — трудоустрой облачко</title>
+  <meta name="description" content="Одной кнопкой выдай облачку портфель, должность и самую странную работу в небе.">
+  <link rel="icon" href="cloud.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="sky" aria-hidden="true">
+    <img class="horizon" src="horizon.svg" alt="">
+    <img class="wisps" src="wisps.svg" alt="">
+  </div>
+  <header>
+    <div class="brand"><img src="cloud.svg" alt="">Бюро облаков</div>
+    <nav aria-label="Бюро">
+      <button id="archive" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 18V6a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2ZM2 10h20"/></svg>
+        <span>Архив</span><b id="count">0</b>
+      </button>
+      <button id="help" aria-label="Как это работает?" aria-haspopup="dialog">?</button>
+    </nav>
+  </header>
+  <main>
+    <div class="copy" aria-live="polite" aria-atomic="true">
+      <h1>Трудоустрой <span>облачко<svg viewBox="0 0 300 25" preserveAspectRatio="none" aria-hidden="true"><path d="M5 19Q126 -3 294 12Q307 14 287 18Q155 11 15 25Q-4 26 5 19" fill="#ffcc47"/></svg></span></h1>
+      <p id="subtitle">В небе полно очень странных вакансий.</p>
+    </div>
+    <div class="stage">
+      <div class="note"><span id="name">Это Пух!</span>
+        <svg viewBox="0 0 92 52" aria-hidden="true"><path d="M86 3C80 23 50 31 50 18C49 4 92 22 11 43M18 29 8 44l17 4"/></svg>
+      </div>
+      <svg class="scene" viewBox="0 0 500 360" aria-hidden="true" fill="none" stroke="#1b2944" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round">
+        <defs>
+          <g id="chef" fill="#fffdf8" transform="rotate(-12 249 60)">
+            <path d="M216 48C184 47 191 6 223 16C231-6 263-5 270 14C298 3 312 42 280 48L280 70Q247 63 216 70Z"/>
+            <path d="M230 49l2 15m30-14-1 14" stroke-width="4"/>
+          </g>
+          <g id="crown" transform="rotate(10 250 58)">
+            <path fill="#ffda54" d="M212 67 196 17l35 19L249 3l18 33 33-20-13 51Q250 59 212 67Z"/>
+            <path fill="#fc746f" stroke-width="4" d="m249 34 8 10-8 9-8-9Z"/>
+          </g>
+          <g id="beret" transform="rotate(-16 245 54)">
+            <path d="M235 28q-2-12 9-17" stroke-width="9"/>
+            <path fill="#ff7165" d="M201 62q-33-4-25-24 15-24 83-14 40 6 38 29l-4 14q-40-11-92 2Z"/>
+            <path d="M200 60q47-11 93-3" stroke-width="4"/>
+          </g>
+          <g id="cap" transform="rotate(8 250 58)">
+            <circle cx="251" cy="14" r="7" fill="#ffca41"/>
+            <path fill="#739eff" d="M194 69q4-54 57-54 45 0 52 54Z"/>
+            <path d="M249 16q17 12 16 42" stroke-width="4"/>
+            <path fill="#ffd353" d="M212 66q17-14 89-6 58 12 7 19Z"/>
+          </g>
+          <g id="night" transform="rotate(9 250 50)">
+            <path fill="#ac98fa" d="M192 70q32-94 114-56 13 6 21 24-26-16-40 29Z"/>
+            <use href="#spark" transform="translate(252 35) scale(.6)" fill="#ffda54" stroke-width="4"/>
+            <path fill="#fffdf8" d="M193 75q-19-4-5-17 40-12 101-3 19 13 0 18-51-7-96 2Z"/>
+            <circle fill="#fffdf8" cx="331" cy="44" r="13"/>
+          </g>
+          <g id="detective" transform="rotate(-8 248 60)">
+            <path fill="#dc9665" d="M197 67l16-48q4-10 34-1 31-10 37-3l16 51Z"/>
+            <path d="M208 47q48-8 83 0" stroke-width="13"/>
+            <path fill="#ffbb74" d="M171 71q-8-18 83-16 82-2 74 17-28 4-68-2-46-2-89 1Z"/>
+          </g>
+          <g id="sprout">
+            <path d="M251 62q0-24 6-35"/>
+            <path fill="#78db99" d="M253 37Q250-2 304 6q-8 44-51 31Zm-5 9q-42 6-48-33 42-1 48 33Z"/>
+          </g>
+          <g id="hat" transform="rotate(11 245 55)">
+            <path fill="#394669" d="M210 59 203 4h88l-8 55Z"/>
+            <path fill="#fb768b" d="M208 39h78l-3 20h-73Z"/>
+            <rect x="181" y="56" width="130" height="14" rx="7" fill="#526288"/>
+          </g>
+          <g id="phones" fill="#aa95ff">
+            <path d="M139 151C130 4 369 4 362 151" stroke-width="17"/>
+            <path d="M139 151C130 4 369 4 362 151" stroke="#aa95ff" stroke-width="7"/>
+            <rect x="119" y="129" width="36" height="58" rx="15"/>
+            <rect x="343" y="129" width="36" height="58" rx="15"/>
+          </g>
+          <path id="spark" d="M0-22Q3-3 15 0Q3 3 0 21Q-3 3-15 0Q-3-3 0-22Z"/>
+          <path id="puff" d="M141 237C67 230 77 133 138 132C131 95 167 72 197 82C222 34 301 44 311 101C341 83 378 105 376 143C438 171 401 254 343 235C327 262 283 267 262 246C237 268 202 262 184 244C167 250 150 247 141 237Z"/>
+          <clipPath id="inside"><use href="#puff"/></clipPath>
+        </defs>
+        <g fill="#ffda54" stroke-width="3.6" class="stars">
+          <use href="#spark" transform="translate(82 94) rotate(9) scale(1.13)"/>
+          <use href="#spark" transform="translate(426 240) rotate(12)"/>
+          <use href="#spark" transform="translate(120 58) rotate(12) scale(.63)"/>
+          <use href="#spark" transform="translate(393 274) scale(.54)"/>
+        </g>
+        <ellipse cx="250" cy="339" rx="100" ry="10" stroke="none" fill="#568bc5" opacity=".22" class="shadow"/>
+        <g class="float">
+          <g id="character">
+            <g id="base">
+            <!-- Little legs and shoes -->
+            <g stroke-width="8">
+              <path d="M209 239q-2 36-25 46m104-52q1 40 29 42"/>
+              <g fill="#283858" stroke-width="5">
+                <path d="M191 279C190 254 157 266 165 287Q171 307 196 292Q205 286 191 279Z"/>
+                <path d="M309 272C311 249 341 253 337 275Q331 297 308 285Q294 279 309 272Z"/>
+                <path d="M172 280q0-5 5-6m143-7q3-4 7-2" stroke="#8091b3" stroke-width="4"/>
+              </g>
+            </g>
+            <use href="#puff" fill="#fffefa" stroke="none"/>
+            <g clip-path="url(#inside)" stroke="none">
+              <path fill="#dbe9ff" d="M90 173Q112 224 155 212Q177 232 203 223Q233 246 261 223Q309 252 337 213Q390 225 409 169L430 287H78Z"/>
+              <path d="M147 133q1-19 14-27m48-16q9-15 25-19" stroke="#f1f5ff" stroke-width="9"/>
+            </g>
+            <use href="#puff"/>
+            <path d="M138 132q13-1 20 4m153-35 2 13m63 29-10-3m-25 98 4-8m-161 14-6-6" stroke-width="5"/>
+            <!-- Face -->
+            <g stroke="none">
+              <g fill="#ffa8a1"><ellipse cx="180" cy="182" rx="20" ry="11"/><ellipse cx="316" cy="182" rx="20" ry="11"/></g>
+              <path d="m172 185 4-6m5 6 4-6m123 6 4-6m5 6 4-6" stroke="#ff817e" stroke-width="3"/>
+              <g class="eyes" fill="#1b2944"><ellipse cx="203" cy="157" rx="9" ry="14"/><ellipse cx="291" cy="157" rx="9" ry="14"/>
+                <g fill="white"><circle cx="206" cy="152" r="2.7"/><circle cx="294" cy="152" r="2.7"/></g>
+              </g>
+            </g>
+            <path d="M232 172c4 15 25 15 30 0"/>
+            <!-- Tie -->
+            <g fill="var(--tie, #ff7165)" stroke-width="4.6" transform="rotate(-8 248 219)">
+              <path d="M242 225l-11 38 16 15 16-15-10-38Z"/>
+              <path d="M236 213q11-3 23 0 5 1-4 15h-15q-10-13-4-15Z"/>
+              <path d="m239 253 15-9" stroke="#fff3cd" stroke-width="5"/>
+            </g>
+            <!-- Briefcase -->
+            <g transform="rotate(13 108 245)">
+              <path d="M90 252v-14q0-8 9-8h13q9 0 9 8v14"/>
+              <rect x="57" y="246" width="98" height="65" rx="10" fill="#ba6743"/>
+              <rect x="57" y="246" width="90" height="65" rx="10" fill="#e48b50" stroke-width="4"/>
+              <path d="M57 270v-14q0-10 10-10h70q10 0 10 10v14q-45 19-90 0Z" fill="#ffb562" stroke-width="4.6"/>
+              <rect x="94" y="270" width="17" height="17" rx="4" fill="#ffdb58" stroke-width="4"/>
+            </g>
+            <path d="M134 201q-27-4-32 19m262-28q38 26 60-19" stroke-width="7"/>
+            <g fill="#fffefa" stroke-width="5">
+              <path d="M91 226c2-15 31-13 28 2-1 7-12 9-14 3-2 7-17 4-14-5Z"/>
+              <g class="wave">
+                <path d="M411 171c-9-13-4-26 5-17l2-16c2-12 13-9 12 3 8-11 18-3 11 7 11-2 11 11 4 20q-16 19-34 3Z"/>
+                <path d="M454 123q10 3 12 14m-7-25q15 4 19 21" fill="none" stroke-width="4"/>
+              </g>
+            </g>
+            </g>
+            <use id="outfit"/>
+          </g>
+        </g>
+      </svg>
+    </div>
+    <button id="hire" aria-keyshortcuts="Space">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 28 2.5 26.5a1.8 1.8 0 0 1 0-2.5L19 7.5 23 11.5 6.5 28a1.8 1.8 0 0 1-2.5 0ZM15 12l4 4"/><path d="M7 3v7M3.5 6.5h7M26 18v9m-4.5-4.5h9M27 2v4m-2-2h4"/></svg>
+      <span>Выдать профессию</span>
+    </button>
+    <div class="hint">или нажми <kbd>Пробел</kbd></div>
+    <noscript>Для выдачи профессий нужен JavaScript.</noscript>
+  </main>
+  <dialog id="panel" aria-labelledby="panel-title">
+    <div class="panel-top">
+      <h2 id="panel-title"></h2>
+      <button id="close" aria-label="Закрыть" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+    </div>
+    <div id="contents"></div>
+  </dialog>
+</body>
+</html>
